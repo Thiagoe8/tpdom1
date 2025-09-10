@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="Logo-Nike.jpg" type="image/x-icon">
+
+  <style>
+     body {
+  background: goldenrod;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+form {
+  background-color: brown;
+  max-width: 450px;       
+  width: 90%;             
+  text-align: center;
+  margin: 20px auto;      
+  border-radius: 10px;
+  padding: 15px;
+}
+
+button {
+  background-color: gray;
+  color: wheat;
+  font-size: 18px;
+  border-radius: 20px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+  width: 90%;
+  max-width: 300px;
+}
+
+nav {
+  background-color: tomato;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  color: white;
+}
+
+footer a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+footer a:hover {
+  color: #aaa;
+}
+
+.textoverde {
+  color: green;
+}
+
+.textoazul {
+  color: blue;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;   
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.caja1, .caja2, .caja3 {
+  flex: 1 1 250px;   
+  margin: 5px;
+  text-align: center;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+  </style>
+</head>
+<body>
+   <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Tienda de Nike</a>
+          <a href="Productos de Tendencia"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Nike</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="" aria-current="" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+                
+              </ul>
+              
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <br><br><br>
+
+      <h1>Carrito de compras</h1>
+      <main>
+        <section class="caja1">
+      <div>
+        <img src="Nike Air Max.jpg" class="img-fluid rounded-start" alt="...">
+          <p>Zapatillas Nike Air Max</p>
+          <p>Precio: $199.999</p>
+          <input class="button" onclick="agregar('Zapatillas Nike Air Max',199999)" type="button" value="Agregar al Carro">
+      </div>
+        </section>
+      
+        <section class="caja2">
+      <div>
+        <img src="Nike Tenis.jpg" class="img-fluid rounded-start" alt="...">
+          <p>Zapatillas Nike Tenis</p>
+          <p>Precio: $149.999</p>
+          <input class="button" onclick="agregar('Zapatillas Nike Tenis',149999)" type="button" value="Agregar al Carro">
+      </div>
+        </section>
+       
+        <section class="caja3">
+      <div>
+        <img src="Nike Sneaker.webp" width="300px" class="img-fluid rounded-start" alt="...">
+          <p>Zapatillas Nike Sneaker</p>
+          <p>Precio: $119.999</p>
+         <input class="button" onclick="agregar('Zapatillas Nike Sneaker',119999)" type="button" value="Agregar al Carro">
+      </div>
+        </section>
+      </main>
+      <br>
+      <p>Listado de productos</p>
+      <p id="listacarrito"></p>
+      <p>Total del Pedido</p>
+      <p id="total"></p>
+      <input type="button" onclick="total()" value="Finalizar compra">
+      <button onclick="enviarPedidoWhatsApp(carrito)">Enviar pedido por WhatsApp</button>
+
+      
+
+      <footer>  Sitio Oficial de Nike Argentina
+        
+           <p>Síguenos en nuestras redes sociales:</p>
+            <a href="https://www.facebook.com/nike" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/Nike" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/nike/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/user/nike" target="_blank"><i class="fab fa-youtube"></i></a>
+           </footer>
+</body>
+</html>
+
+
+      <script>
+          var carrito= [];
+          var totalpedido=0;
+
+          function agregar(producto,precio){
+              carrito.push({producto,precio});
+              totalpedido= totalpedido + precio
+              document.getElementById("listacarrito").innerHTML= ""
+
+            for (let i = 0; i < carrito.length; i++) {
+              var carro = carrito[i];
+              document.getElementById("listacarrito").innerHTML += "Producto: " + carro.producto + " precio: $" + carro.precio + "<br>" ;
+              
+            }
+
+            }
+
+            function calcular(){
+              return carrito.reduce((suma,producto) => suma + producto.precio, 0);
+            }
+
+            function total(){
+              var total = calcular();
+              document.getElementById("total").innerHTML= "El total es $"+ total;
+              alert("compra realizada con exito, muchas gracias, el total de la compra es: $" + total);
+            }
+
+              function enviarPedido() {
+               let total = calcular();
+               let mensaje = "Hola! Quiero hacer este pedido:\n\n";
+               carrito.forEach((prod) => {
+               mensaje += `- ${prod.producto}: $${prod.precio}\n`;
+               });
+               mensaje += `\nTotal: $${total}`;
+
+               let telefono = "549351418636"; 
+               let url = `https://api.whatsapp.com/send?phone=${telefono}&text=${encodeURIComponent(mensaje)}`;
+               window.location.href = url;
+}
+         
+    
+
+      
+
+
+           
+
+      </script>
+
+

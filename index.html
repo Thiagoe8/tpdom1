@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="Logo-Nike.jpg" type="image/x-icon">
+
+    <style>
+      body{
+        background-color: lightblue;
+      }
+      .contenedorpadre{
+        text-align: center;
+      }
+      
+      footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+    color: white;
+  }
+
+  footer a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+  }
+
+  footer a:hover {
+    color: #aaa;
+  }
+      .textoverde{
+        color: green;
+      }
+      .textoazul{
+        color: blue;
+      }
+    
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Tienda de Nike</a>
+          <a href="Productos de Tendencia"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Nike</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="index.html" href="#">Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="carrito.html">Carrito</a>
+                </li>
+                
+              </ul>
+              
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main>
+        <section>
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="slogan-de-nike-especial_33_0_610_380.jpg" width="200px" height="300px" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="carrusel.jpg" width="200px" height="300px" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="nike shox.jpg" width="200px" height="300px" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            
+        </section>
+
+        <br><br>
+
+        <section>
+          <h1>Productos Tendencia</h1>
+          
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <div class="card-body">
+                      <a href="producto.html"><img src="Nike Air Max.jpg" class="card-img-top" alt="..."></a>  
+                      <h5 class="card-title">Nike Air Max</h5>
+                      <p class="textoverde">$199.999</p>
+                    </div>
+                    <div class="card-footer">
+                    <p class="textoazul">20% OFF</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card h-100">
+                    
+                    <div class="card-body">
+                      
+                        <a href="productos.html"><img src="Nike Tenis.jpg" class="card-img-top" alt="..."></a>
+                      <h5 class="card title">Nike Tenis</h5>
+                      <p class="textoverde">$149.999</p>
+                    </div>
+                    <div class="card-footer">
+                     <p class="textoverde">Mismo precio en 12 cuotas de $15.000</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="card h-100">
+                    <a href="zapa.html"><img src="Nike Sneaker.webp" class="card-img-top" alt="..."></a>
+                    <div class="card-body">
+                        
+                      <h5 class="card-title">Nike Sneaker</h5>
+                      <p class="textoverde">$119.999</p>
+                    </div>
+                    <div class="card-footer">
+                     <p class="textoverde">Envió gratis</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </section>
+          
+      </main>
+      <br><br>
+     <footer>  Sitio Oficial de Nike Argentina
+        <div class="contenedorpadre">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Al6PbKd7J1M?si=SI4IRLGbrIL7CR6D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+           <p>Síguenos en nuestras redes sociales:</p>
+  <a href="https://www.facebook.com/nike" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://twitter.com/Nike" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.instagram.com/nike/" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.youtube.com/user/nike" target="_blank"><i class="fab fa-youtube"></i></a>
+           </footer>
+</body>
+</html>
